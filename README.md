@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm AshleyHuangHub 💡
 
-<!--
-**AshleyHuangHub/AshleyHuangHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minimal code, maximal vibes. Embedded systems developer.
 
-Here are some ideas to get you started:
+> CS student | TypeScript & Node.js. Always shipping something. 🎧 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring web performance
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning Swift and Go
+- `JavaScript & React`
+- `Rust & WebAssembly`
+- `Python, Go & Rust`
+- `Kotlin`
+- `Python`
+- `HTML & CSS`
+- `Swift`
+- 🌱 Learning Indonesian and Lithuanian
+- 📍 Based in Cambridge USA
+- ⚡ Enjoys pixel art
+- Turkish & Bulgarian speaker
+- distributed systems
+- CSS
+- self-hosting
+- ⚡ I learned Git before I learned HTML.
